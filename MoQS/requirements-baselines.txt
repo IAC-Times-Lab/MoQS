@@ -1,0 +1,11 @@
+# Extra packages needed only by the baselines (install on top of requirements.txt)
+einops            # MMPD, DUET
+pandas            # interPDN, LatentTSF
+openpyxl          # interPDN reads idx2.xlsx
+PyWavelets        # Dynamic TMoE (layers/Embed.py imports pywt)
+pytorch-lattice   # DLN-SQR
+reformer-pytorch  # K2VAE (imported by its attention module)
+matplotlib        # LatentTSF utils/tools.py
+transformers      # Time-MoE (released with 4.40.1)
+torch-timeseries  # DiffPTS (embeddings and attention blocks of torch_timeseries.nn)
+pyyaml            # PPM, DiffPTS
