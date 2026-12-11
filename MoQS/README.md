@@ -27,7 +27,9 @@ forecasters produce all of them with a single prediction head.
   ground-truth future and supervises the latent states on which the gate relies.
 
 <p align="center">
-  <img src="assets/framework.png" width="95%" alt="Overall architecture of MoQS">
+  <a href="MoQS/fig/MoQS.pdf">
+    <img src="MoQS/fig/MoQS.png" width="95%" alt="Overall architecture of MoQS">
+  </a>
 </p>
 
 ## Main Results
